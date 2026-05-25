@@ -1,0 +1,49 @@
+*{
+    box-sizing: border-box;
+    padding: 0%;
+    margin: 0%;
+}
+
+.container{
+    display:grid; /*ativa o display grid*/
+    height:100vh;
+    grid-template-columns: 0.5fr 1fr 1fr ;
+    grid-template-areas: 
+    "cabeçalho cabeçalho cabeçalho"
+    "aside conteudo conteudo"
+    "aside seção1 seção2"
+    "rodape rodape rodape"
+    ;
+    gap: 10px;
+    justify-content: center;
+}
+
+.item1{
+    grid-area: cabeçalho;
+    background-color: rgb(144, 226, 199);
+}
+
+.item2{
+    grid-area: aside;
+    background-color: bisque;
+}
+
+.item3{
+    grid-area: conteudo;
+    background-color: rgb(206, 206, 255);
+}
+
+.item4{
+    grid-area: seção1;
+    background-color: rgb(241, 100, 100);
+}
+
+.item5{
+    grid-area: seção2;
+    background-color: rgb(241, 200, 138);
+}
+
+.item6{
+    grid-area: rodape;
+    background-color: rgb(68, 25, 25);
+}

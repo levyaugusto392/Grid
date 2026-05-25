@@ -1,0 +1,56 @@
+*{
+    box-sizing: border-box;
+    padding: 0%;
+    margin: 0%;
+}
+
+.casa{
+    display: grid;
+    height: 100vh;
+    grid-template-columns: 1.5fr 1fr 1fr;
+    grid-template-areas: 
+    "sala cozinha cozinha"
+    "garagem quarto banheiro "
+    ;
+    gap: 5px;
+
+}
+
+.comodo1{
+    grid-area:sala;
+    background-color: aqua;
+    display: flex;
+    justify-content: center;
+    align-items: center;    
+}
+
+.comodo2{
+    grid-area: cozinha;
+    background-color: rgb(120, 175, 175);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.comodo3{
+    grid-area: garagem;
+    background-color: rgb(187, 159, 124);
+display: flex;
+justify-content: center;
+align-items: center;
+}
+.comodo4{
+    grid-area: quarto;
+    background-color: brown;
+display: flex;
+justify-content: center;
+align-items: center;
+}
+
+.comodo5{
+    grid-area: banheiro;
+    background-color: blueviolet;
+display: flex;
+justify-content: center;
+align-items: center;
+}
